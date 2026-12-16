@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071426"><title>Admin Console | Northstar</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="inner-page">
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="brand-mark">N</span><span>NORTHSTAR<span class="brand-sub">ADMIN CONSOLE</span></span></a>
+    <div class="header-actions"><span class="admin-chip">ADMIN ACCESS</span><button class="outline-btn" id="logoutBtn">Sign out ↗</button></div>
+  </header>
+  <main class="admin-wrap">
+    <div class="admin-heading"><div><div class="eyebrow"><span></span> SECURITY OVERVIEW</div><h1 class="page-title">Admin <em>console.</em></h1><p class="muted">Review registered accounts and authentication activity.</p></div><button id="refreshBtn" class="outline-btn">↻ Refresh data</button></div>
+    <div id="adminMessage" class="message"></div>
+    <section class="stats-grid">
+      <article class="stat-card"><span>TOTAL ACCOUNTS</span><strong id="totalUsers">—</strong></article>
+      <article class="stat-card"><span>LOGIN SUCCESSES</span><strong id="successCount">—</strong></article>
+      <article class="stat-card"><span>FAILED LOGINS</span><strong id="failedCount">—</strong></article>
+    </section>
+    <section class="table-panel">
+      <div class="section-head"><div><p class="kicker">AUTHENTICATION LOG</p><h2>Recent login attempts</h2></div><span class="live-tag"><i></i> LIVE DATA</span></div>
+      <div class="table-scroll"><table><thead><tr><th>TIME</th><th>EMAIL</th><th>RESULT</th><th>DETAIL</th></tr></thead><tbody id="attemptRows"><tr><td colspan="4" class="empty">Loading activity…</td></tr></tbody></table></div>
+    </section>
+    <section class="table-panel">
+      <div class="section-head"><div><p class="kicker">USER DIRECTORY</p><h2>Registered accounts</h2></div></div>
+      <div class="table-scroll"><table><thead><tr><th>NAME</th><th>EMAIL</th><th>REGISTERED</th></tr></thead><tbody id="userRows"><tr><td colspan="3" class="empty">Loading accounts…</td></tr></tbody></table></div>
+    </section>
+    <p class="privacy-note">Security note: passwords are never displayed or stored in the activity log. Failed sign-in events are recorded by the server-side function.</p>
+  </main>
+  <footer>© <span id="year"></span> NORTHSTAR PORTAL <span>RESTRICTED ADMIN AREA</span></footer>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="assets/config.js"></script><script src="assets/admin.js"></script>
+</body></html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071426"><title>My Workspace | Northstar</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="inner-page">
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="brand-mark">N</span><span>NORTHSTAR<span class="brand-sub">ACCOUNT PORTAL</span></span></a>
+    <button class="outline-btn" id="logoutBtn">Sign out ↗</button>
+  </header>
+  <main class="dashboard-wrap">
+    <div class="eyebrow"><span></span> PERSONAL WORKSPACE</div>
+    <h1 class="page-title">Your space,<br><em>all in one place.</em></h1>
+    <section class="welcome-panel">
+      <div class="panel-icon">✦</div><div><p class="kicker">SIGNED IN SUCCESSFULLY</p><h2 id="welcomeName">Welcome</h2><p id="userEmail" class="muted"></p></div>
+    </section>
+    <section class="info-grid">
+      <article class="info-card"><span class="card-label">ACCOUNT STATUS</span><h3>Active</h3><p>Your account is ready to use.</p></article>
+      <article class="info-card"><span class="card-label">ACCESS LEVEL</span><h3 id="roleLabel">Member</h3><p>Your workspace access is protected.</p></article>
+    </section>
+    <p id="dashMessage" class="message"></p>
+  </main>
+  <footer>© <span id="year"></span> NORTHSTAR PORTAL <span>YOUR ACCOUNT, YOUR CONTROL</span></footer>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="assets/config.js"></script><script src="assets/dashboard.js"></script>
+</body></html>

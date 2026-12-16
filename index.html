@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071426">
+  <title>Northstar | Account Portal</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">N</span><span>NORTHSTAR<span class="brand-sub">ACCOUNT PORTAL</span></span></a>
+    <span class="secure-label"><i></i> SECURE ACCESS</span>
+  </header>
+
+  <main class="shell">
+    <section class="hero">
+      <div class="eyebrow"><span></span> YOUR SPACE. YOUR ACCOUNT.</div>
+      <h1>Welcome to your<br><em>digital workspace.</em></h1>
+      <p class="hero-copy">Sign in to continue, or create an account to get started. Your account activity is protected and monitored.</p>
+      <div class="hero-foot"><span class="shield">◇</span> Protected account access <b>•</b> Secure authentication</div>
+    </section>
+
+    <section class="auth-card" aria-label="Account access">
+      <div class="card-top"><div class="mini-logo">N</div><span class="tiny-status"><i></i> SYSTEM ONLINE</span></div>
+      <div class="tabs">
+        <button class="tab active" id="loginTab" type="button">Sign in</button>
+        <button class="tab" id="signupTab" type="button">Create account</button>
+      </div>
+
+      <form id="loginForm" class="auth-form">
+        <div class="form-heading"><h2>Welcome back</h2><p>Enter your details to access your account.</p></div>
+        <label>Email address<input id="loginEmail" type="email" autocomplete="email" placeholder="you@example.com" required maxlength="254"></label>
+        <label>Password<input id="loginPassword" type="password" autocomplete="current-password" placeholder="Enter your password" required minlength="6"></label>
+        <button class="primary-btn" type="submit"><span>Sign in to account</span><b>↗</b></button>
+        <p class="form-note">New here? <button class="text-btn" type="button" data-switch="signup">Create an account</button></p>
+      </form>
+
+      <form id="signupForm" class="auth-form hidden">
+        <div class="form-heading"><h2>Create your account</h2><p>It only takes a moment to get started.</p></div>
+        <label>Full name<input id="signupName" type="text" autocomplete="name" placeholder="Your full name" required maxlength="80"></label>
+        <label>Email address<input id="signupEmail" type="email" autocomplete="email" placeholder="you@example.com" required maxlength="254"></label>
+        <label>Password<input id="signupPassword" type="password" autocomplete="new-password" placeholder="At least 8 characters" required minlength="8"></label>
+        <label>Confirm password<input id="signupConfirm" type="password" autocomplete="new-password" placeholder="Repeat your password" required minlength="8"></label>
+        <button class="primary-btn" type="submit"><span>Create account</span><b>↗</b></button>
+        <p class="form-note">Already registered? <button class="text-btn" type="button" data-switch="login">Sign in</button></p>
+      </form>
+      <div id="message" class="message" role="status" aria-live="polite"></div>
+      <div class="card-bottom"><span>ENCRYPTED CONNECTION</span><span>AUTH PORTAL <b>01</b></span></div>
+    </section>
+  </main>
+  <footer>© <span id="year"></span> NORTHSTAR PORTAL <span>BUILT FOR A CONNECTED WORLD</span></footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="assets/config.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
